@@ -3,7 +3,7 @@
 - [Home](Home)
 
 **Fundamentos**
-- [Visão geral](01-Visao-geral)
+- [Visão geral](01-Visão-geral)
 - [Instalação e conexão](02-Instalacao-e-conexao)
 - [Tipos e modelagem](03-Tipos-e-modelagem)
 - [DDL e estrutura](04-DDL-e-estrutura)
