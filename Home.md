@@ -2,6 +2,7 @@
 
 Guia prático para aprender PostgreSQL do básico ao intermediário, usando um único banco de laboratório e exemplos que podem ser executados passo a passo.
 
+<!--
 ## Roteiro
 
 1. [Visão geral](01-Visao-geral)
@@ -22,6 +23,7 @@ Guia prático para aprender PostgreSQL do básico ao intermediário, usando um �
 16. [Importação e exportação](16-Importacao-e-Exportacao)
 17. [Exercícios](17-Exercicios)
 18. [psql](18-psql)
+-->
 
 ## Laboratório
 
