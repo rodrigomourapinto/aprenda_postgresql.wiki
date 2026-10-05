@@ -25,7 +25,7 @@ Guia prático para aprender PostgreSQL do básico ao intermediário, usando um �
 
 ## Laboratório
 
-Os scripts ficam em [`exemplos/`](../../blob/main/exemplos) e podem ser usados em nuvem no [postgreSQL playground](https://dbfiddle.dev/postgres)
+Os scripts ficam em [`exemplos/`](../blob/main/exemplos) e podem ser usados em nuvem no [postgreSQL playground](https://dbfiddle.dev/postgres)
 
 O fluxo recomendado é:
 
