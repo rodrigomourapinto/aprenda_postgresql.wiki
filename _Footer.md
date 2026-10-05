@@ -1,4 +1,4 @@
-### PostgreSQL em PT-BR
+### PostgreSQL
 
 - [Home](Home)
 
