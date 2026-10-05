@@ -29,18 +29,18 @@ Os scripts ficam em [`exemplos/`](../../blob/main/exemplos) e podem ser usados e
 
 O fluxo recomendado é:
 
-* [01-schema.sql](../../blob/main/exemplos/01-schema.sql)
-* [02-dados.sql](../../blob/main/exemplos/02-dados.sql)
-* [03-crud.sql](../../blob/main/exemplos/03-crud.sql)
-* [04-consultas.sql](../../blob/main/exemplos/04-consultas.sql)
-* [05-joins.sql](../../blob/main/exemplos/05-joins.sql)
-* [06-subconsultas-e-cte.sql](../../blob/main/exemplos/06-subconsultas-e-cte.sql)
-* [07-funcoes.sql](../../blob/main/exemplos/07-funcoes.sql)
-* [08-views-e-triggers.sql](../../blob/main/exemplos/08-views-e-triggers.sql)
-* [09-plpgsql.sql](../../blob/main/exemplos/09-plpgsql.sql)
-* [10-transacoes.sql](../../blob/main/exemplos/10-transacoes.sql)
-* [11-seguranca.sql](../../blob/main/exemplos/11-seguranca.sql)
-* [12-performance.sql](../../blob/main/exemplos/12-performance.sql)
+* [01-schema.sql](../blob/main/exemplos/01-schema.sql)
+* [02-dados.sql](../blob/main/exemplos/02-dados.sql)
+* [03-crud.sql](../blob/main/exemplos/03-crud.sql)
+* [04-consultas.sql](../blob/main/exemplos/04-consultas.sql)
+* [05-joins.sql](../blob/main/exemplos/05-joins.sql)
+* [06-subconsultas-e-cte.sql](../blob/main/exemplos/06-subconsultas-e-cte.sql)
+* [07-funcoes.sql](../blob/main/exemplos/07-funcoes.sql)
+* [08-views-e-triggers.sql](../blob/main/exemplos/08-views-e-triggers.sql)
+* [09-plpgsql.sql](../blob/main/exemplos/09-plpgsql.sql)
+* [10-transacoes.sql](../blob/main/exemplos/10-transacoes.sql)
+* [11-seguranca.sql](../blob/main/exemplos/11-seguranca.sql)
+* [12-performance.sql](../blob/main/exemplos/12-performance.sql)
 
 ## Para quem é
 
